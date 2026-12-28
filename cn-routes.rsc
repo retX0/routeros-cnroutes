@@ -1,4 +1,4 @@
-# 3860 China IPv4 routes from misakaio/chnroutes2, gateway 10.23.19.31
+# 3857 China IPv4 routes from misakaio/chnroutes2, gateway 10.23.19.31
 /ip route remove [find comment="cn-via-zt-new"]
 /ip route
 add dst-address=1.1.8.0/24 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
@@ -3358,10 +3358,7 @@ add dst-address=211.90.128.0/18 gateway=10.23.19.31 distance=1 comment="cn-via-z
 add dst-address=211.90.192.0/20 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
 add dst-address=211.90.216.0/21 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
 add dst-address=211.90.224.0/19 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
-add dst-address=211.91.0.0/18 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
-add dst-address=211.91.64.0/19 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
-add dst-address=211.91.96.0/20 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
-add dst-address=211.91.120.0/21 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
+add dst-address=211.91.0.0/17 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
 add dst-address=211.91.128.0/18 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
 add dst-address=211.91.216.0/21 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
 add dst-address=211.91.224.0/19 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
