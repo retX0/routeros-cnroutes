@@ -1,4 +1,4 @@
-# 3856 China IPv4 routes from misakaio/chnroutes2, gateway 10.23.19.31
+# 3854 China IPv4 routes from misakaio/chnroutes2, gateway 10.23.19.31
 /ip route remove [find comment="cn-via-zt-new"]
 /ip route
 add dst-address=1.1.8.0/24 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
@@ -1821,8 +1821,7 @@ add dst-address=116.198.144.0/20 gateway=10.23.19.31 distance=1 comment="cn-via-
 add dst-address=116.198.160.0/20 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
 add dst-address=116.198.176.0/21 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
 add dst-address=116.198.192.0/18 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
-add dst-address=116.199.24.0/23 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
-add dst-address=116.199.62.0/23 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
+add dst-address=116.199.0.0/18 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
 add dst-address=116.199.66.0/23 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
 add dst-address=116.199.110.0/23 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
 add dst-address=116.204.0.0/17 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
@@ -2034,8 +2033,7 @@ add dst-address=119.27.160.0/19 gateway=10.23.19.31 distance=1 comment="cn-via-z
 add dst-address=119.28.28.0/24 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
 add dst-address=119.29.0.0/16 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
 add dst-address=119.31.192.0/19 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
-add dst-address=119.32.0.0/20 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
-add dst-address=119.32.28.0/22 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
+add dst-address=119.32.0.0/18 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
 add dst-address=119.36.0.0/16 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
 add dst-address=119.37.0.0/23 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
 add dst-address=119.37.2.0/24 gateway=10.23.19.31 distance=1 comment="cn-via-zt-new"
